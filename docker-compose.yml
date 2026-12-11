@@ -51,7 +51,7 @@ services:
       # so `${SMTP_PASS:-}` stayed empty although the value was set in Coolify. Unset still means "mailer off" (503).
       SMTP_PASS: ${SMTP_PASS}
       MAIL_FROM: ${MAIL_FROM}
-      MAIL_TO: ${MAIL_TO:-christoph.manicke@gmx.de}
+      MAIL_TO: ${MAIL_TO:-info@christophmanicke.de}
       ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-https://christophmanicke.de,https://www.christophmanicke.de}
     logging:
       driver: journald

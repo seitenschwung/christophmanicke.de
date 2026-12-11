@@ -19,5 +19,5 @@ after green CI; the Coolify app is found or created by name (repository variable
 - `mailer/`: `POST /api/anfrage` from the request form, sent via SMTP. Tests: `cd mailer && npm ci && node --test *.test.mjs`.
 
 **Request form mail (owner, once):** in Coolify set `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` (secret) and
-`MAIL_FROM` for a mailbox on the practice's domain, optionally `MAIL_TO` (default christoph.manicke@gmx.de),
+`MAIL_FROM` for a mailbox on the practice's domain, optionally `MAIL_TO` (default info@christophmanicke.de),
 then redeploy. Until then the mailer answers 503 and the form opens the visitor's mail program instead.
