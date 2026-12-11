@@ -24,8 +24,7 @@
 <style>
 @font-face { font-family: "Archivo"; font-style: normal; font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; src: url(assets/fonts/archivo-var.woff2) format("woff2"); }
 
-/* The calm version: one page that scrolls like a page. Nothing moves on its own; the version with the
-   scroll transitions lives under /fancy/. Same colours, type and texts as that one. */
+/* The calm version: one page that scrolls like a page. Nothing moves on its own. */
 :root {
   --paper: #f7f7f5;
   --sand: #ebe9e5;
@@ -114,7 +113,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 /* the practice's motif under the hero: the spine, lying */
 /* as wide as the text and the portrait above it; the drawing is cut close around the vertebrae */
 .spine { margin-top: clamp(2rem, 4vw, 3rem); width: 100%; height: auto; overflow: visible; }
-/* the spine is a row of buttons: a vertebra opens a card with a small fact about it, as on /fancy. Nothing moves until it is touched. */
+/* the spine is a row of buttons: a vertebra opens a card with a small fact about it. Nothing moves until it is touched. */
 .hero { position: relative; }
 .spine .v { fill: var(--navy); transition: fill 320ms ease, translate 260ms ease; }
 .spine .seg[data-region="isg"] .v { fill: var(--sea); }
@@ -186,7 +185,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .timeline strong { display: block; font-weight: 600; line-height: 1.3; }
 .timeline span { display: block; margin-top: 2px; font-size: var(--step-small); line-height: 1.45; color: #c3cad8; }
 
-/* ---------- the practice: the map across the whole width, a card on it, as on /fancy. No scroll scene: the map pulls back
+/* ---------- the practice: the map across the whole width, a card on it. No scroll scene: the map pulls back
    from the pin to the old town and the Förde as it scrolls into view, exactly as far as the page has moved, and back again
    when scrolling up. Nothing plays by itself, nothing holds the page. ---------- */
 .practice { position: relative; }
@@ -282,7 +281,7 @@ details[open] .plus::after { transform: none; }
 }
 
 /* ---------- footer ---------- */
-/* the sea blue with the Förde and its lighthouse showing through, fading out at the top and the bottom, as on /fancy */
+/* the sea blue with the Förde and its lighthouse showing through, fading out at the top and the bottom */
 .foot { position: relative; isolation: isolate; background: var(--sea); color: #fff; padding: clamp(3rem, 6vw, 4.5rem) 0 28px; }
 .foot::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url(assets/story/foerde.webp) 50% 60% / cover no-repeat; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 32%, #000 72%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 32%, #000 72%, transparent 100%); }
 .foot-call { margin-top: clamp(6rem, 16vh, 11rem); font-size: clamp(2.75rem, 1rem + 6vw, 6.5rem); font-weight: 600; font-stretch: var(--wide); letter-spacing: -0.05em; line-height: 0.9; max-width: none; }
@@ -444,14 +443,12 @@ details[open] .plus::after { transform: none; }
         <p class="kicker">Über mich</p>
         <h2 id="about-title">Fast wäre alles anders gekommen.</h2>
         <div class="story-row">
-          <!-- TODO Manicke: VW-Bus-Anekdote im Wortlaut bestätigen -->
           <p class="statement">Als die Zusage fürs Medizinstudium kam, war mein kleiner VW-Bus schon gepackt, Richtung Italien. Und hätte es mit der Medizin nicht geklappt? Dann wäre ich heute wohl Tischler.</p>
           <figure class="chip"><img src="assets/v2/portrait-manicke.webp" width="528" height="700" alt="" loading="lazy"></figure>
         </div>
       </div>
       <div>
         <p class="path-title" id="path-title">Mein Weg</p>
-        <!-- TODO Manicke: Stationen und Reihenfolge bestätigen, Jahreszahlen ergänzen (Quelle bisher nur Arztverzeichnisse) -->
         <ol class="timeline" aria-labelledby="path-title">
           <li><strong>Studium der Humanmedizin</strong><span>Statt nach Italien ging es in den Hörsaal.</span></li>
           <li><strong>Facharzt für Neurochirurgie</strong><span>Schwerpunkt Wirbelsäule</span></li>
@@ -474,7 +471,6 @@ details[open] .plus::after { transform: none; }
       <h2 id="practice-title">Zeit für Ihre Fragen</h2>
       <address>Burgstraße&nbsp;2, 4.&nbsp;Stock<br>24103&nbsp;Kiel</address>
       <p>In der Kieler Innenstadt, zwischen Altem Markt und Schloss. Der 4.&nbsp;Stock ist mit dem Aufzug erreichbar.</p>
-      <!-- TODO Manicke: Originalsatz zur Selbstständigkeit einsetzen -->
       <p class="quote">„Sie entscheiden. Ich gebe Ihnen die Orientierung dafür.“</p>
       <div class="row">
         <a class="pill" href="#kontakt">Gespräch anfragen</a>
@@ -569,7 +565,6 @@ details[open] .plus::after { transform: none; }
       <nav aria-label="Rechtliches">
         <a class="link" href="impressum.html">Impressum</a>
         <a class="link" href="datenschutz.html">Datenschutz</a>
-        <a class="link" href="fancy/">Fassung mit Animationen</a>
       </nav>
       <p class="credits" id="bildnachweis">Karte der Praxis: © <a class="link" href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> (ODbL). Förde mit Leuchtturm Friedrichsort: Marvin Radke über <a class="link" href="https://unsplash.com/photos/w5kP_L-67Sk">Unsplash</a>.</p>
     </div>
