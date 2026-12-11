@@ -4,7 +4,7 @@ Praxis-Website (Neurochirurg, Kiel): statische HTML-Seiten, kein Build-Schritt, 
 Node-Mailer für das Anfrageformular. Sprache der Seiten und Commits: Deutsch (Commits teils englisch, Dependabot).
 
 ## Wo was liegt
-- `index.html` Startseite (Wirbelsäule, Karte, Formular, Inline-CSS/JS, ~800 Zeilen); `fancy/index.html` alte Seite unter `/fancy`
+- `index.html` Startseite (Wirbelsäule, Karte, Formular, Inline-CSS/JS, ~800 Zeilen)
 - `impressum.html`, `datenschutz.html` (+ `assets/legal.css`), `robots.txt`, `sitemap.xml`
 - `assets/` Bilder/Fonts/Video; `assets/credits.json` + `assets/v2/credits.json` Lizenz-/Bildnachweise
 - `mailer/` `POST /api/anfrage`: `lib.mjs` (Config, Validierung, Limiter, Handler), `server.mjs` (Port 3000), `*.test.mjs`
@@ -15,7 +15,7 @@ Node-Mailer für das Anfrageformular. Sprache der Seiten und Commits: Deutsch (C
 
 ## Befehle (alle geprüft)
 - Dev-Server (statisch): `python3 -m http.server 8080 --bind 0.0.0.0` im Repo-Root (nginx-Regeln gelten dort nicht;
-  `/fancy` wird als Verzeichnis ausgeliefert, `/api/anfrage` fehlt, das Formular fällt auf `mailto:` zurück)
+  `/api/anfrage` fehlt, das Formular fällt auf `mailto:` zurück)
 - Mailer-Tests: `cd mailer && npm ci && node --test *.test.mjs` (49 Tests, <5 s)
 - Mailer lokal ohne SMTP: `cd mailer && MAIL_DRY_RUN=1 MAIL_FROM=a@b.de MAIL_TO=c@d.de ALLOWED_ORIGINS=http://localhost:8080 node server.mjs`
   (Port 3000 fest; ohne Dry-Run SMTP_HOST/PORT/USER/PASS nötig, sonst 503)
