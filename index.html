@@ -508,7 +508,7 @@ details[open] .plus::after { transform: none; }
           <li>Ihre Anfrage geht direkt an mich und wird vertraulich behandelt.</li>
         </ul>
       </div>
-      <form class="request" action="mailto:christoph.manicke@gmx.de" method="post" enctype="text/plain">
+      <form class="request" action="mailto:info@christophmanicke.de" method="post" enctype="text/plain">
         <p class="hp" aria-hidden="true"><label>Bitte leer lassen <input name="website" tabindex="-1" autocomplete="off"></label></p>
         <div class="field">
           <label for="f-name">Ihr Name</label>
@@ -557,7 +557,7 @@ details[open] .plus::after { transform: none; }
         <p>Dr. med. Christoph Manicke<br>Neurochirurgie, Schwerpunkt Wirbelsäule</p>
       </div>
       <p>Burgstraße&nbsp;2<br>24103&nbsp;Kiel, 4.&nbsp;Stock</p>
-      <p>Sprechstunde<br>nach Vereinbarung<br><a class="link" href="mailto:christoph.manicke@gmx.de">christoph.manicke@gmx.de</a></p>
+      <p>Sprechstunde<br>nach Vereinbarung<br><a class="link" href="mailto:info@christophmanicke.de">info@christophmanicke.de</a></p>
       <a class="up link" href="#top">Nach oben</a>
     </div>
     <p class="foot-call">Alles in Ruhe.</p>
@@ -768,7 +768,7 @@ document.querySelectorAll('[data-anliegen]').forEach((a) => a.addEventListener('
     const f = form.elements;
     const note = f.nachricht.value.trim();
     const body = `Guten Tag Herr Dr. Manicke,\n\nich bitte um ein Gespräch.\nMein Anliegen: ${f.anliegen.value}\nZeitraum: ${f.zeitraum.value}${note ? `\n\n${note}` : ''}\n\nSie erreichen mich unter ${f.email.value.trim()}.\n\nMit freundlichen Grüßen\n${f.name.value.trim()}`;
-    location.href = `mailto:christoph.manicke@gmx.de?subject=${encodeURIComponent('Anfrage: ' + f.anliegen.value)}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:info@christophmanicke.de?subject=${encodeURIComponent('Anfrage: ' + f.anliegen.value)}&body=${encodeURIComponent(body)}`;
   };
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
