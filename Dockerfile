@@ -9,7 +9,7 @@ RUN npm ci --omit=dev --no-audit --no-fund
 
 # Only what the pages actually reference goes live. Everything else in assets/ (originals, unused MRI pictures,
 # the screenshot with patient data) stays in the repository.
-FROM alpine:3.24 AS site
+FROM alpine:3.25 AS site
 WORKDIR /site
 COPY index.html impressum.html datenschutz.html robots.txt sitemap.xml ./
 COPY assets/ ./assets/
